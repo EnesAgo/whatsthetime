@@ -1,0 +1,44 @@
+{
+  "name": "whatsthetime",
+  "version": "1.0.0",
+  "description": "Get the time (clock)",
+  "main": "index.js",
+  "bin": {
+    "whatsthetime": "bin/whats.js",
+    "whats": "bin/whats.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "bin"
+  ],
+  "type": "commonjs",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [
+    "time",
+    "clock",
+    "hhmm",
+    "hh:mm",
+    "local time",
+    "current time",
+    "now",
+    "format",
+    "cli",
+    "terminal"
+  ],
+  "author": "Enes Ago",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EnesAgo/whatsthetime.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EnesAgo/whatsthetime/issues"
+  },
+  "homepage": "https://github.com/EnesAgo/whatsthetime#readme",
+  "devDependencies": {
+    "mocha": "^12.0.3"
+  }
+}
